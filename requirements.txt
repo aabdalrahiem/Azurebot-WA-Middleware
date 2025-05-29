@@ -1,0 +1,7 @@
+azure-functions
+azure-functions-worker
+requests
+aiohttp
+python-dotenv
+pyjwt
+cryptography
